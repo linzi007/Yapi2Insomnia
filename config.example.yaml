@@ -1,0 +1,7 @@
+yapi_base_url: "https://your-yapi-domain.com"
+yapi_token: "your_yapi_token_here"
+yapi_uid: "your_yapi_uid_here"
+project_id: 1454
+output_file: "insomnia_export.yaml"
+insomnia_file: "existing_insomnia.yaml"
+incremental: false
